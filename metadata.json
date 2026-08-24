@@ -1,0 +1,8 @@
+{
+  "name": "VectorFlow 3D",
+  "description": "Advanced 3D mathematical graphing platform for scalar and vector fields, featuring calculus operations like curl and divergence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
